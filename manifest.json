@@ -1,0 +1,17 @@
+{
+  "name": "Roma sottovoce",
+  "short_name": "Roma",
+  "description": "Des anecdotes sur Rome qui apparaissent quand tu passes devant les lieux.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5eee3",
+  "theme_color": "#f5eee3",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
